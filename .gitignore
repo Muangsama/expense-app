@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.npm/
+
+
+# Env & logs
+.env
+*.log
+
+
+# Docker
+*.pid
+
+
+# Misc
+.DS_Store

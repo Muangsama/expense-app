@@ -1,0 +1,16 @@
+{
+"name": "expense-app",
+"version": "1.0.0",
+"description": "Simple Expense API with Express + MySQL (Docker Compose)",
+"main": "src/index.js",
+"type": "module",
+"scripts": {
+"start": "node src/index.js",
+"dev": "node --watch src/index.js"
+},
+"dependencies": {
+"express": "^4.19.2",
+"mysql2": "^3.11.0",
+"sequelize": "^6.37.3"
+}
+}
